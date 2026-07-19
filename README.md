@@ -34,6 +34,19 @@ A powerful, merged tool to generate and identify session strings for both **Tele
    python session_tool.py
    ```
 
+## Hosting (Bot Mode)
+You can host this as a Telegram Bot for interactive session generation.
+1. Create a bot via [@BotFather](https://t.me/BotFather) and get the `BOT_TOKEN`.
+2. Add `BOT_TOKEN` to your `.env` file.
+3. Run the bot:
+   ```bash
+   python bot.py
+   ```
+
+### Deployment
+- **Docker**: Use the provided `Dockerfile`.
+- **Heroku/Render**: Use the provided `Procfile` (runs in `worker` mode).
+
 ## Usage
 Follow the on-screen prompts to select the library you want to generate a session for.
 
